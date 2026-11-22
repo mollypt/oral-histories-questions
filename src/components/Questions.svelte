@@ -282,11 +282,11 @@ onMount(()=> {
 		width: 65%;
 		margin: 1% auto 1%;
 		height: 1.6rem;
-		font-size: .8rem;
+		font-size: 1rem;
 		text-align: center;
 		vertical-align: baseline;
 		color: #2a0c03d3;
-		opacity: .1;
+		opacity: .8;
 		font-weight: 600;
 		transition: opacity .1s ease;
 		font-family: "itc-avant-garde-gothic-pro";
@@ -317,8 +317,8 @@ onMount(()=> {
 	}
 	.question {
 		text-align: center;
-		font-size: 1.25rem;
-		opacity: .8;
+		font-size: 1.3rem;
+		opacity: .7;
 		font-family: "minion-pro", "itc-avant-garde-gothic-pro","franklin-gothic-urw","adobe-garamond-pro", "Georgia",  Georgia, Helvetica, sans-serif;
 		color: #fad0c6;
 
@@ -330,11 +330,12 @@ onMount(()=> {
 
 	.answer {
 		text-align: center;
-		font-size: 1.2rem;
-		opacity: .4;
+		font-size: 1.225rem;
+		opacity: .6;
 		font-family: "Atlas Grotesk";
 		color: #fad0c6;
 		font-family: "minion-pro", "itc-avant-garde-gothic-pro","franklin-gothic-urw","adobe-garamond-pro", "Georgia",  Georgia, Helvetica, sans-serif;
+		
 	}
 
 	.answer.on {
@@ -347,7 +348,7 @@ onMount(()=> {
 		font-family: "minion-pro", "itc-avant-garde-gothic-pro","franklin-gothic-urw","adobe-garamond-pro", "Georgia",  Georgia, Helvetica, sans-serif;
 		color: #fad0c6;
 		font-size: 1rem;
-		opacity: .8;
+		opacity: .75;
 		width: 50%;
 		margin: auto;
 		margin-top: 8%;
@@ -395,7 +396,7 @@ onMount(()=> {
 		/* margin-top: 4%; */
 		margin: .75% auto 0;		
 		font-size: .9rem;
-		opacity: .5;
+		opacity: .75;
 		color: #fad0c6;
 		font-family: "itc-avant-garde-gothic-pro";
 
